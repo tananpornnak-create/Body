@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BODY SCENT — Fragrance Crafted for Your Mood</title>
+  <link rel="stylesheet" href="style.css">
+  <style>
+    /* สไตล์เฉพาะสำหรับ Hero Section ให้เต็มจอแรกอย่างเรียบหรู */
+    .hero-section {
+      min-height: calc(100vh - 82px);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      padding: 4rem 0;
+      background-color: var(--bg-primary);
+      border-bottom: 1px solid var(--border-light);
+    }
+
+    .hero-content {
+      max-width: 820px;
+      margin: 0 auto;
+    }
+
+    .hero-title {
+      font-family: var(--font-serif);
+      font-size: clamp(2.1rem, 4vw, 3.35rem);
+      font-weight: 400;
+      line-height: 1.45;
+      color: var(--text-primary);
+      margin-bottom: 2.5rem;
+      letter-spacing: 0.02em;
+    }
+
+    .hero-divider {
+      width: 48px;
+      height: 1px;
+      background-color: var(--accent-bronze);
+      margin: 0 auto 2.5rem;
+    }
+
+    .mood-card-link {
+      display: block;
+      height: 100%;
+    }
+
+    .mood-card-link .mood-card {
+      height: 100%;
+      display: flex;
+      flex-direction: column;
+      justify-content: space-between;
+    }
+
+    .mood-card-action {
+      margin-top: 2rem;
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.16em;
+      color: var(--accent-bronze);
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+    }
+
+    .mood-card:hover .mood-card-action {
+      color: var(--text-primary);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container nav-container">
+      <a href="index.html" class="brand-logo">BODY SCENT</a>
+      <nav>
+        <ul class="nav-links">
+          <li><a href="index.html" class="active">หน้าแรก</a></li>
+          <li><a href="product.html">สินค้าทั้งหมด</a></li>
+          <li><a href="order.html">สั่งซื้อสินค้า</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Full-Screen Minimalist Hero Section -->
+  <main>
+    <section class="hero-section">
+      <div class="container hero-content">
+        <span class="subtitle-tag">BODY SCENT COLLECTION</span>
+        <h1 class="hero-title">
+          เติมเต็มตัวตนและสร้างความมั่นใจในทุกจังหวะของวัน<br>
+          ด้วยกลิ่นหอมที่ออกแบบมาเพื่อเข้ากับอารมณ์ของคุณโดยเฉพาะ
+        </h1>
+        <div class="hero-divider"></div>
+        <a href="product.html" class="btn">ดูสินค้าทั้งหมด</a>
+      </div>
+    </section>
+
+    <!-- 4 Moods Section -->
+    <section class="section section-cream" id="moods">
+      <div class="container">
+        <div class="section-header">
+          <span class="subtitle-tag">SCENT BY MOOD</span>
+          <h2>เลือกกลิ่นหอมที่สะท้อนอารมณ์ของคุณ</h2>
+          <p>ค้นพบ 4 บุคลิกความหอมที่รังสรรค์ขึ้นอย่างพิถีพิถัน เพื่อโอบรับทุกความรู้สึกในแต่ละวัน</p>
+        </div>
+
+        <div class="grid-4">
+          <!-- Mood 1: Fresh -->
+          <a href="product.html?mood=fresh" class="mood-card-link mood-fresh">
+            <article class="mood-card">
+              <div>
+                <h3 class="mood-underline">
+                  <span class="mood-dot"></span>Fresh
+                </h3>
+                <p>
+                  ปลุกความสดใสและเติมพลังให้ทุกเช้าด้วยสัมผัสกลิ่นที่โปร่ง เบาสบาย และสะอาดราวกับเพิ่งอาบน้ำเสร็จใหม่ๆ พร้อมให้คุณเริ่มต้นวันอย่างกระปรี้กระเปร่า
+                </p>
+              </div>
+              <span class="mood-card-action">สำรวจกลิ่น Fresh &rarr;</span>
+            </article>
+          </a>
+
+          <!-- Mood 2: Sweet -->
+          <a href="product.html?mood=sweet" class="mood-card-link mood-sweet">
+            <article class="mood-card">
+              <div>
+                <h3 class="mood-underline">
+                  <span class="mood-dot"></span>Sweet
+                </h3>
+                <p>
+                  โอบกอดความรู้สึกด้วยความหวานแผ่วเบาที่ชวนให้ผ่อนคลาย สะท้อนเสน่ห์ความอ่อนโยน น่ารัก และอบอุ่นใจในแบบที่เป็นธรรมชาติ
+                </p>
+              </div>
+              <span class="mood-card-action">สำรวจกลิ่น Sweet &rarr;</span>
+            </article>
+          </a>
+
+          <!-- Mood 3: Confident -->
+          <a href="product.html?mood=confident" class="mood-card-link mood-confident">
+            <article class="mood-card">
+              <div>
+                <h3 class="mood-underline">
+                  <span class="mood-dot"></span>Confident
+                </h3>
+                <p>
+                  เสริมบุคลิกให้ดูดี นิ่งสงบ และน่าเชื่อถือ ด้วยกลิ่นหอมสะอาดที่มีระดับ ช่วยสร้างความพร้อมให้คุณก้าวออกไปพบปะผู้คนได้อย่างเต็มภาคภูมิ
+                </p>
+              </div>
+              <span class="mood-card-action">สำรวจกลิ่น Confident &rarr;</span>
+            </article>
+          </a>
+
+          <!-- Mood 4: Romance -->
+          <a href="product.html?mood=romance" class="mood-card-link mood-romance">
+            <article class="mood-card">
+              <div>
+                <h3 class="mood-underline">
+                  <span class="mood-dot"></span>Romance
+                </h3>
+                <p>
+                  เผยเสน่ห์ที่อบอุ่น น่าหลงใหล และชวนให้จดจำ ด้วยความหวานลุ่มลึกที่ช่วยสร้างบรรยากาศพิเศษในทุกช่วงเวลาสำคัญ
+                </p>
+              </div>
+              <span class="mood-card-action">สำรวจกลิ่น Romance &rarr;</span>
+            </article>
+          </a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <a href="index.html" class="brand-logo">BODY SCENT</a>
+      <p class="footer-tagline">
+        เติมเต็มตัวตนและสร้างความมั่นใจในทุกจังหวะของวัน ด้วยกลิ่นหอมที่ออกแบบมาเพื่อเข้ากับอารมณ์ของคุณโดยเฉพาะ
+      </p>
+      <div class="footer-bottom">
+        &copy; 2026 BODY SCENT. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

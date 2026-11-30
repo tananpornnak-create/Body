@@ -1,0 +1,102 @@
+[
+  {
+    "id": "bs-fresh-30",
+    "name": "Body Spray - Fresh (30ml)",
+    "mood": "fresh",
+    "type": "spray",
+    "size": "30ml",
+    "price": 89,
+    "image": "images/fresh.jpg",
+    "description": "พกพาความสดชื่นโปร่งสบายติดตัวไปได้ทุกที่ เพื่อเติมความตื่นตัวและกลิ่นหอมสะอาดได้ทันใจตลอดวัน"
+  },
+  {
+    "id": "bs-fresh-100",
+    "name": "Body Spray - Fresh (100ml)",
+    "mood": "fresh",
+    "type": "spray",
+    "size": "100ml",
+    "price": 199,
+    "image": "images/fresh.jpg",
+    "description": "สเปรย์น้ำหอมขวดใหญ่สำหรับใช้ประจำทุกวัน มอบสัมผัสกลิ่นสะอาด โปร่ง เบาสบาย ให้คุณรู้สึกสดชื่นยาวนาน"
+  },
+  {
+    "id": "bs-sweet-30",
+    "name": "Body Spray - Sweet (30ml)",
+    "mood": "sweet",
+    "type": "spray",
+    "size": "30ml",
+    "price": 89,
+    "image": "images/sweet.jpg",
+    "description": "สเปรย์น้ำหอมขนาดกะทัดรัดที่พร้อมมอบความหวานละมุน อ่อนโยน และความรู้สึกสบายใจให้คุณในทุกสถานการณ์"
+  },
+  {
+    "id": "bs-sweet-100",
+    "name": "Body Spray - Sweet (100ml)",
+    "mood": "sweet",
+    "type": "spray",
+    "size": "100ml",
+    "price": 199,
+    "image": "images/sweet.jpg",
+    "description": "เติมเต็มความน่ารักอ่อนโยนได้ทุกเช้า ด้วยสเปรย์น้ำหอมกลิ่นหวานแผ่วเบาที่ให้ความรู้สึกอบอุ่นและผ่อนคลายอย่างลงตัว"
+  },
+  {
+    "id": "bs-confident-30",
+    "name": "Body Spray - Confident (30ml)",
+    "mood": "confident",
+    "type": "spray",
+    "size": "30ml",
+    "price": 89,
+    "image": "images/confident.jpg",
+    "description": "เติมความมั่นใจและบุคลิกที่ดูดีน่าเชื่อถือได้ง่ายๆ ในระหว่างวัน ด้วยขนาดพกพาที่พร้อมลุยไปกับคุณทุกนัดหมาย"
+  },
+  {
+    "id": "bs-confident-100",
+    "name": "Body Spray - Confident (100ml)",
+    "mood": "confident",
+    "type": "spray",
+    "size": "100ml",
+    "price": 199,
+    "image": "images/confident.jpg",
+    "description": "สร้างความประทับใจแรกที่ดูดีและน่าเชื่อถือในทุกวันทำงาน ด้วยกลิ่นหอมสะอาดที่ช่วยเสริมความมั่นใจได้เต็มร้อย"
+  },
+  {
+    "id": "bs-romance-30",
+    "name": "Body Spray - Romance (30ml)",
+    "mood": "romance",
+    "type": "spray",
+    "size": "30ml",
+    "price": 89,
+    "image": "images/romance.jpg",
+    "description": "พกพาเสน่ห์ความหอมอบอุ่นชวนหลงใหลไว้ใกล้ตัว เพื่อพร้อมเปลี่ยนช่วงเวลาธรรมดาให้น่าจดจำได้ทุกเมื่อ"
+  },
+  {
+    "id": "bs-romance-100",
+    "name": "Body Spray - Romance (100ml)",
+    "mood": "romance",
+    "type": "spray",
+    "size": "100ml",
+    "price": 199,
+    "image": "images/romance.jpg",
+    "description": "สะท้อนเสน่ห์ความหวานลุ่มลึกและอบอุ่นน่าค้นหา ให้ทุกการเคลื่อนไหวของคุณเต็มไปด้วยกลิ่นอายที่น่าจดจำ"
+  },
+  {
+    "id": "ro-fresh-50",
+    "name": "Roll-On - Fresh",
+    "mood": "fresh",
+    "type": "rollon",
+    "size": "50ml",
+    "price": 149,
+    "image": "images/fresh.jpg",
+    "description": "โรลออนที่ช่วยปกป้องกลิ่นกายพร้อมมอบสัมผัสสะอาด โปร่งสบาย ให้ใต้วงแขนรู้สึกสดชื่นและตื่นตัวตลอดวัน"
+  },
+  {
+    "id": "ro-sweet-50",
+    "name": "Roll-On - Sweet",
+    "mood": "sweet",
+    "type": "rollon",
+    "size": "50ml",
+    "price": 149,
+    "image": "images/sweet.jpg",
+    "description": "โรลออนกลิ่นหวานละมุนแผ่วเบา ช่วยดูแลความมั่นใจใต้วงแขนอย่างอ่อนโยน พร้อมมอบความรู้สึกสบายใจในทุกกิจกรรม"
+  }
+]
